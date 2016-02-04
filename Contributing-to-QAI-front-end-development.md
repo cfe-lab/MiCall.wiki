@@ -25,3 +25,15 @@ The front-end is implemented with ~~Ruby on Rails~~ [Sinatra](http://www.sinatra
 ## Version control
 The QAI system is tracked with an internal Subversion repository. 
 
+## Installation
+1. Install [Subversion](https://subversion.apache.org/download.cgi)
+2. Import the SVN repository: `svn import svn://192.168.68.61/QAI`
+3. Create a copy of `sinatra/config/development.placeholder.rb` as `development.rb`.
+4. In this new copy, edit the settings as required for your developer environment, particularly the Oracle database access credentials (make sure to use a read-only test user account) and the absolute file paths to data folders.
+5. Start a local instance of the QAI development server on port `3000`:
+```
+ruby qai.rb -e development -p 3000
+```
+6. Access the server by directing your web browser to `localhost:3000`.
+7. Use your CFE lab credentials to log into your QAI system.  Note that your development server should be communicating with the users table on the lab database.
+
