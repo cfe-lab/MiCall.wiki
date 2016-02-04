@@ -8,9 +8,8 @@ The front-end is implemented with ~~Ruby on Rails~~ [Sinatra](http://www.sinatra
 * Ruby 2.2.2
 * sinatra 1.4.6
 * dbi 0.4.5 
-* ruby-oci8 2.1.8
+* ruby-oci8 2.1.8 (requires [Oracle Instant Client](http://www.oracle.com/technetwork/database/features/instant-client/index-097480.html))
 * thin 1.6.3
-* sinatra 1.4.6
 * sinatra-contrib 1.4.6
 * activesupport 4.0.13
 * activerecord 4.0.13
@@ -20,8 +19,8 @@ The front-end is implemented with ~~Ruby on Rails~~ [Sinatra](http://www.sinatra
 * sqlite3 1.3.10
 * moneta 0.8.0
 * erubis 2.7.0
-* rack-test 0.6.3
-* rack 1.5.5
+* rack-test 0.6.3 (installed with sinatra-contrib)
+* rack 1.5.5 (installed with sinatra gem)
 
 ## Version control
 The QAI system is tracked with an internal Subversion repository. 
