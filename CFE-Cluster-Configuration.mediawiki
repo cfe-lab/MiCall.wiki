@@ -83,7 +83,15 @@
 |-
 | -1
 | Octomore
+| not yet assigned
 | 00:1E:67:FE:FB:76  
+| E5-2680 v3
+| 24
+|-
+| 0
+| Uigeadail
+| not yet assigned
+| unknown
 | E5-2680 v3
 | 24
 |}
