@@ -95,3 +95,8 @@
 | E5-2680 v3
 | 24
 |}
+
+== Long term plan ==
+* Stabilize Octomore as a clustered computing environment
+* Promote Octomore to production cluster and migrate Psyduck and Gyrados
+* Demote Bulbasaur to development cluster
