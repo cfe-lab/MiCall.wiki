@@ -70,3 +70,20 @@
 | E5-2670v2
 | 20
 |}
+
+
+== Development cluster (Octomore) ==
+{|
+|Number
+|Nickname
+|MAC address
+|eth1 IP address
+| CPU
+| Cores
+|-
+| -1
+| Octomore
+| 00:1E:67:FE:FB:76  
+| E5-2680 v3
+| 24
+|}
