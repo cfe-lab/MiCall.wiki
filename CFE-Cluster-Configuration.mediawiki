@@ -1,11 +1,11 @@
 == Production cluster (Bulbasaur) ==
 {|
-|Number
-|Nickname
-|MAC address
-|eth1 IP address
-| CPU
-| Cores
+! Number
+! Nickname
+! MAC address
+! eth1 IP address
+! CPU
+! Cores
 |-
 | -1
 |Bulbasaur
@@ -74,12 +74,12 @@
 
 == Development cluster (Octomore) ==
 {|
-|Number
-|Nickname
-|MAC address
-|eth1 IP address
-| CPU
-| Cores
+! Number
+! Nickname
+! MAC address
+! eth1 IP address
+! CPU
+! Cores
 |-
 | -1
 | Octomore
