@@ -1,2 +1,3 @@
 == Developer resources ==
-[[Contributing to QAI front-end development]]
+* [[Contributing to QAI front-end development]]
+* [[CFE cluster configuration]]
