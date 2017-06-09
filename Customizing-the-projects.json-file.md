@@ -24,3 +24,10 @@ Separating the definition of individual regions from the `regions` field within 
 ## Regions
 
 Both seed and coordinate reference sequences are defined by *region* entries in the JSON file.  Typically, a seed reference is a nucleotide sequence (`is_nucleotide=true`) and may be assigned to a seed group.  In contrast, a coordinate reference is typically an amino acid sequence (`is_nucleotide=false`) and has no seed group assignment (`null`).
+
+The nucleotide or amino acid sequence is specified as a double-quoted string.  The convention in MiCall is to break these strings up into comma-separated substrings of a maximum 65 characters each:
+```
+  "ATAGGACAAGGAATTTGTAGAGCTATTTTAAACATACCTAGAAGAATCAGACAGGGCCTCGAAAG",
+  "AGCTTTGCTATAA"
+``` 
+These strings are contained in a JSON array object defined by square brackets `[...]`.
